@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8971049273",
+    "project_id": "arii-app-fb9b5",
+    "storage_bucket": "arii-app-fb9b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8971049273:android:2cbbf602e824f5fb29f0e8",
+        "android_client_info": {
+          "package_name": "com.example.arii_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3bwyL4YeGLQwMpHEhZSPXdE3Uil_9lUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

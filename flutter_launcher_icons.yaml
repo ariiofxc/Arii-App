@@ -1,0 +1,23 @@
+flutter_launcher_icons:
+  image_path: "assets/paw_logo.png"
+  image_path_android: "assets/paw_logo.png"
+  image_path_ios: "assets/paw_logo.png"
+  remove_alpha_ios: true
+  
+  android:
+    notification_icon: "ic_notification"
+    notification_icon_color: "#2D2D2D"
+    generate: true
+  
+  ios:
+    image_type: png
+    generate: true
+  
+  macos:
+    generate: false
+  
+  windows:
+    generate: false
+  
+  linux:
+    generate: false
